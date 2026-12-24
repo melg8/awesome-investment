@@ -9,6 +9,7 @@ The content is for informational purposes only, you should not construe any such
 ## General
 * [finance.yahoo.com/](https://finance.yahoo.com/) Stocks, indexes, screeners, news.
 * [finviz.com](https://finviz.com) Screener, maps, portfolio.
+* [TraderSight](https://www.tradersight.com/) End-of-day U.S. stock and ETF screener for reviewing swing setups.
 * [freestockcharts.com](https://www.freestockcharts.com/)
 * [ghostfol.io](https://ghostfol.io/) Open Source Wealth Management Software: Stocks, etfs, cryptocurrencies, asset allocation.
 * [investing.com](https://in.investing.com/) Markets, charts, portfolio, tools and more.
