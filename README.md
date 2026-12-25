@@ -27,6 +27,7 @@ The content is for informational purposes only, you should not construe any such
 * [tradingview.com](https://ru.tradingview.com/) Markets, stocks, scripts, charts.
 * [ycharts.com](https://ycharts.com/) Stocks analysis, charts, news.
 * [zoonova.com](https://www.zoonova.com/) Analysis of etfs, stocks, charts, news etc.
+* [aikstockdata.com](https://aikstockdata.com/) Korean equities (KOSPI/KOSDAQ/KONEX) T+1 confirmed closes, DART disclosure timestamps, quarterly earnings, free API/CSV and remote MCP, no API key.
 
 ## Portfolios
 * [okama.io](https://okama.io/#/lazy-portfolios) Portfolios backtesting.
